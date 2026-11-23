@@ -1,4 +1,4 @@
-The Intersection Configurator allows the user to see
+FishBowl allows the user to see
 intersection-specific parameters, such as the coordinates
 of the lane markings. It also allows the user to conduct
 thin plate spline rectification, producing TPS map files
@@ -13,7 +13,7 @@ TPS file.
 The workflow is as follows. Start the GUI.
 
 ```bash
-python intersection_configurator.py
+python fishbowl.py
 ```
 
 Make sure you have a snapshot of a frame from a fisheye video,

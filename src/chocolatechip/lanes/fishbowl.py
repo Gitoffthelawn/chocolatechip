@@ -1,4 +1,4 @@
-# chocolatechip/lanes/intersection_configurator.py
+# chocolatechip/lanes/fishbowl.py
 from __future__ import annotations
 
 from PySide6 import QtWidgets
@@ -11,10 +11,10 @@ from chocolatechip.intersections import cam_lookup, map_image_for
 import glob
 
 
-class SwissKnife(QtWidgets.QMainWindow):
+class FishBowl(QtWidgets.QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("ChocolateChip — Intersection Configurator")
+        self.setWindowTitle("FishBowl")
         self.resize(1500, 950)
 
         self.tabs = QtWidgets.QTabWidget()
@@ -124,7 +124,7 @@ class SwissKnife(QtWidgets.QMainWindow):
 
 def main():
     app = QtWidgets.QApplication([])
-    win = SwissKnife()
+    win = FishBowl()
     win.show()
     app.exec()
 
